@@ -1,0 +1,11 @@
+﻿{
+  "agentId": 2,
+  "agentName": "remon-runner",
+  "poolId": 1,
+  "poolName": "Default",
+  "serverUrl": "https://pipelinesghubeus4.actions.githubusercontent.com/vSBqKsjvqz4Pmq64gBxds4WtUOxeZznmEwnIn8DI7HMhWP9cof/",
+  "gitHubUrl": "https://github.com/Remon85/mtfir",
+  "workFolder": "workfolder-testingvalu",
+  "useV2Flow": true,
+  "serverUrlV2": "https://broker.actions.githubusercontent.com/"
+}
